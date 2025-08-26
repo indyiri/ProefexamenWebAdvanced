@@ -1,0 +1,14 @@
+main {
+    margin: 50px;
+}
+button{
+    margin-left: 50px;
+}
+.groen {
+    background-color: green;
+    color: white;
+}
+.rood {
+    background-color: red;
+    color: white;
+}
